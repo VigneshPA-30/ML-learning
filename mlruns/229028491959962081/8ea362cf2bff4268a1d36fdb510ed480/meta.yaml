@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/229028491959962081/8ea362cf2bff4268a1d36fdb510ed480/artifacts
+end_time: 1755520374306
+entry_point_name: ''
+experiment_id: '229028491959962081'
+lifecycle_stage: active
+run_id: 8ea362cf2bff4268a1d36fdb510ed480
+run_name: illustrious-mare-317
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755520309446
+status: 3
+tags: []
+user_id: pavig

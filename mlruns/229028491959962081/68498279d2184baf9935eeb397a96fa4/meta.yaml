@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/229028491959962081/68498279d2184baf9935eeb397a96fa4/artifacts
+end_time: 1755522569482
+entry_point_name: ''
+experiment_id: '229028491959962081'
+lifecycle_stage: active
+run_id: 68498279d2184baf9935eeb397a96fa4
+run_name: enchanting-boar-592
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755522445970
+status: 3
+tags: []
+user_id: pavig

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/229028491959962081/aa48d03316664d998eede7808c9e859a/artifacts
+end_time: 1755520177784
+entry_point_name: ''
+experiment_id: '229028491959962081'
+lifecycle_stage: active
+run_id: aa48d03316664d998eede7808c9e859a
+run_name: polite-asp-64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755520102094
+status: 4
+tags: []
+user_id: pavig

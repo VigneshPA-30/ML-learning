@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/229028491959962081/models/m-6bf8acb982c04d8098892d91d7102092/artifacts
+creation_timestamp: 1755522556167
+experiment_id: '229028491959962081'
+last_updated_timestamp: 1755522569222
+model_id: m-6bf8acb982c04d8098892d91d7102092
+model_type: ''
+name: peaceful-cat-441
+source_run_id: 68498279d2184baf9935eeb397a96fa4
+status: 2
+status_message: null

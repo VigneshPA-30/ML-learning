@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/762056200028394530/96571bc1b2ea49eeb307bfc46d036bb3/artifacts
+end_time: 1755404064656
+entry_point_name: ''
+experiment_id: '762056200028394530'
+lifecycle_stage: active
+run_id: 96571bc1b2ea49eeb307bfc46d036bb3
+run_name: auspicious-bird-414
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755404064462
+status: 3
+tags: []
+user_id: pavig

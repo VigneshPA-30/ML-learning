@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/762056200028394530/2b125e34fd6c42588b068beba3505fbd/artifacts
+end_time: 1755404275761
+entry_point_name: ''
+experiment_id: '762056200028394530'
+lifecycle_stage: active
+run_id: 2b125e34fd6c42588b068beba3505fbd
+run_name: chill-owl-152
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755404275602
+status: 3
+tags: []
+user_id: pavig
